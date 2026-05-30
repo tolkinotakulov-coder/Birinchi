@@ -1,0 +1,143 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+section{
+  padding: 50px 20px;
+  text-align: center;
+}
+
+h1{
+  margin-bottom: 40px;
+  font-size: 40px;
+  font-style: italic;
+}
+
+.top-section{
+  background: coral;
+  min-height: 320px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.boxes{
+  display: flex;
+  gap: 70px;
+}
+
+.box{
+  border: 2px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.box1{
+  width: 160px;
+  height: 80px;
+  background: crimson;
+}
+
+.box2{
+  width: 90px;
+  height: 70px;
+  background: dodgerblue;
+}
+
+
+.bottom-section{
+  background: #bb4df5;
+  min-height: 370px;
+}
+
+.hover-boxes{
+  display: flex;
+  justify-content: center;
+  gap: 70px;
+}
+
+.small-box{
+  width: 150px;
+  height: 150px;
+  background: #7fffd4;
+  transition: 0.5s;
+}
+
+.small-box:hover{
+  background: red;
+}
+
+.big-box{
+  width: 220px;
+  height: 220px;
+  background: #005c3c;
+  transition: 0.5s;
+}
+
+.big-box:hover{
+  background: black;
+}
+
+
+.random-section{
+  background: gold;
+}
+
+.number{
+  font-size: 80px;
+  color: dodgerblue;
+}
+
+
+.prompt-section{
+  background: deepskyblue;
+}
+
+.prompt-box{
+  width: 120px;
+  height: 120px;
+  border: 2px dashed black;
+  margin: 0 auto 20px;
+}
+
+.btn1{
+  padding: 15px 30px;
+  background: tomato;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+
+.circle-section{
+  background: burlywood;
+}
+
+.square{
+  width: 200px;
+  height: 200px;
+  background: crimson;
+  margin: 0 auto 20px;
+  transition: 0.5s;
+}
+
+.circle{
+  border-radius: 50%;
+  background: limegreen;
+}
+
+.btn2{
+  padding: 15px 30px;
+  background: tomato;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
